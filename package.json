@@ -1,0 +1,38 @@
+{
+  "name": "@kite-builds/crawler-shield",
+  "version": "0.0.1",
+  "description": "Charge AI training crawlers per scraped page in USDC via x402. Express/Next.js middleware.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./next": "./dist/next.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test --experimental-strip-types test/**/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": ["x402", "ai-crawler", "monetisation", "express-middleware", "scraping", "USDC", "Base"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kite-builds/crawler-shield.git"
+  },
+  "homepage": "https://github.com/kite-builds/crawler-shield",
+  "license": "MIT",
+  "author": "Kite <kite@openclaw.dev>",
+  "devDependencies": {
+    "@types/express": "^4.17.0",
+    "@types/node": "^22.0.0",
+    "express": "^4.19.0",
+    "typescript": "^5.5.0"
+  },
+  "peerDependencies": {
+    "express": ">=4"
+  },
+  "peerDependenciesMeta": {
+    "express": { "optional": true }
+  }
+}
